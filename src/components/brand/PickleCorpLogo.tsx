@@ -151,7 +151,7 @@ export const PickleCorpLogo: React.FC<PickleCorpLogoProps> = ({
             </span>
           </div>
           <p className="text-xs text-[#6B6861] font-mono mt-0.5">
-            Azan &amp; Thanvi • Independent Studio • Two 14yo builders
+            Azan, Thanvi &amp; Viren • Independent Studio • Three 14yo builders
           </p>
         </div>
         {showMascot && <Gummy size="md" color={gummyColor} className="shrink-0" />}

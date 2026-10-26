@@ -66,7 +66,7 @@ export const Footer: React.FC = () => {
               </span>
               <span className="hidden sm:inline text-[#E8E5DD]">•</span>
               <span className="font-mono text-[#6B6861]">
-                Azan &amp; Thanvi • Favors over fiat
+                Azan, Thanvi &amp; Viren • Favors over fiat
               </span>
             </div>
           </div>
