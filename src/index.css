@@ -1,0 +1,163 @@
+@import "tailwindcss";
+@source "../index.html";
+@source "./**/*.{ts,tsx}";
+
+@layer base {
+  :root {
+    --font-display: 'Iowan Old Style', 'Palatino Linotype', Palatino, Georgia, serif;
+    --font-serif: var(--font-display);
+    --font-sans: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+
+    /* Crisp Botanical Canvas & Surface System */
+    --color-canvas: #F4EFE6;          /* Warm ivory paper */
+    --color-surface: #FCFAF6;         /* Soft ivory surface */
+    --color-surface-subtle: #EAE3D7;  /* Warm inset */
+    --color-border: #D6CCBC;          /* Warm paper ruling */
+    --color-border-subtle: #E9E1D5;   /* Hairline guide */
+    
+    --color-text-main: #211B18;       /* Espresso ink */
+    --color-text-muted: #5B5149;      /* Warm slate */
+    --color-text-faint: #857A6C;      /* Antique sage */
+
+    /* User Emerald & Jade Green Spectrum */
+    --color-green-pine: #294638;      /* Heritage moss */
+    --color-green-jade: #657A5A;      /* Olive sage */
+    --color-green-emerald: #9AA77E;   /* Soft sage */
+    --color-green-meadow: #C4C99B;    /* Pale pistachio */
+    --color-green-mint: #E6D98A;      /* Butter wash */
+
+    /* Vibrant Complementary Color Spectrum */
+    --color-coral: #8B3042;           /* Oxblood */
+    --color-amber: #E8C75A;           /* Gen Z butter */
+    --color-azure: #4C5BEA;           /* Cobalt pop */
+    --color-violet: #7C5C75;          /* Muted plum */
+  }
+
+  body {
+    font-family: var(--font-sans);
+    background-color: #F4EFE6;
+    color: #0F2417;
+    line-height: 1.6;
+    letter-spacing: -0.012em;
+    min-height: 100vh;
+  }
+
+  ::selection {
+    background-color: #E6C75A;
+    color: #211B18;
+  }
+
+  :focus-visible {
+    outline: 2px solid #4C5BEA;
+    outline-offset: 2px;
+  }
+}
+
+.font-serif {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.025em;
+}
+
+.display-type {
+  font-family: var(--font-display);
+  font-weight: 700;
+  letter-spacing: -0.035em;
+}
+
+.font-sans {
+  font-family: var(--font-sans);
+}
+
+.font-mono {
+  font-family: var(--font-mono);
+}
+
+/* Scrubbable number hover cue */
+.scrubbable-val {
+  border-bottom: 2px dashed #248b46;
+  color: #005b32;
+  font-family: var(--font-mono);
+  font-weight: 700;
+  cursor: ew-resize;
+  user-select: none;
+  transition: all 0.15s ease;
+  padding: 0 4px;
+  border-radius: 4px;
+}
+
+.scrubbable-val:hover {
+  background-color: rgba(162, 216, 154, 0.35);
+  border-bottom-style: solid;
+}
+
+/* Studio Plate - Crisp Studio Surface */
+.studio-plate {
+  background-color: #FFFFFF;
+  border: 1px solid #D8E6D7;
+  box-shadow: 
+    0 1px 3px rgba(0, 40, 20, 0.04),
+    0 10px 25px -5px rgba(0, 40, 20, 0.06);
+  border-radius: 1.5rem;
+}
+
+/* Drafting Reticle Frame */
+.drafting-canvas-frame {
+  position: relative;
+  background-color: #EDF3ED;
+  border: 1px solid #D8E6D7;
+  border-radius: 1.25rem;
+}
+
+.drafting-canvas-frame::before {
+  content: "+";
+  position: absolute;
+  top: 8px;
+  left: 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #6B8B74;
+}
+
+.drafting-canvas-frame::after {
+  content: "+";
+  position: absolute;
+  bottom: 8px;
+  right: 8px;
+  font-family: var(--font-mono);
+  font-size: 10px;
+  color: #6B8B74;
+}
+
+/* Custom Range Slider Thumb */
+input[type="range"] {
+  accent-color: #005b32;
+}
+
+input[type="range"]::-webkit-slider-thumb {
+  appearance: none;
+  width: 22px;
+  height: 22px;
+  border-radius: 50%;
+  background: #005b32;
+  border: 3px solid #FFFFFF;
+  box-shadow: 0 2px 6px rgba(0, 40, 20, 0.3);
+  cursor: grab;
+  transition: transform 0.15s ease;
+}
+
+input[type="range"]::-webkit-slider-thumb:active {
+  cursor: grabbing;
+  transform: scale(1.15);
+  background: #248b46;
+}
+
+/* Clean Typography Meta Stamp */
+.meta-stamp {
+  font-family: var(--font-sans);
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  font-size: 0.6875rem;
+  font-weight: 700;
+}
